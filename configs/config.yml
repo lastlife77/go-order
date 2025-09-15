@@ -1,0 +1,26 @@
+port: "8080"
+
+db:
+  username: "postgres"
+  password: "root"
+  host: "localhost"
+  port: "5436"
+  dbname: "postgres"
+  sslmode: "disable"
+
+kafka:
+  topic: "my-topic"
+  broker_address: "localhost:9092"
+  group_id: "go-order-group"
+
+cors:
+  allow_origins:
+    - "*"
+
+  allow_methods:
+    - "*"
+
+  allow_headers:
+    - "*"
+
+  allow_credentials: true
